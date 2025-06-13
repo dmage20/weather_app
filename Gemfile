@@ -58,7 +58,7 @@ group :test do
   gem "selenium-webdriver"
   gem "vcr"
   gem "webmock"
-  gem "shoulda-matchers", "~> 5.0"
+  gem "shoulda-matchers", "~> 6.5"
 end
 
 gem "rspec-rails", "~> 8.0"
